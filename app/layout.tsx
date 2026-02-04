@@ -13,12 +13,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: "Rishi Akkala | AI/ML Engineer & Researcher",
+    title: "Rishi Akkala | AI Systems",
     description: "Personal portfolio of Rishi Akkala, showcasing AI/ML engineering expertise, research publications, and professional experience.",
     keywords: ["AI", "ML", "Machine Learning", "Artificial Intelligence", "Engineer", "Researcher", "Portfolio"],
     authors: [{ name: "Rishi Akkala" }],
     openGraph: {
-        title: "Rishi Akkala | AI/ML Engineer & Researcher",
+        title: "Rishi Akkala | AI Systems",
         description: "Personal portfolio of Rishi Akkala, showcasing AI/ML engineering expertise, research publications, and professional experience.",
         type: "website",
     },
