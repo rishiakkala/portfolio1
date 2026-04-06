@@ -269,6 +269,6 @@ export const portfolioData = {
         github: "https://github.com/rishiakkala",
         linkedin: "https://linkedin.com/in/rishiakkala",
         instagram: "https://www.instagram.com/rishiakkala/",
-        resume: "https://drive.google.com/file/d/1KbpizEmTV02-ZRA7sxp5D_45vzjzaPqV/view?usp=sharing",
+        resume: "https://drive.google.com/file/d/1D5U204I5iPCJCkqwDftW7XXRoO5sBaIJ/view?usp=sharing",
     },
 };
