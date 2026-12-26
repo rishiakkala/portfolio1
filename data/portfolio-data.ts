@@ -94,13 +94,6 @@ const experience: Experience[] = [
         scene: "wallAircraft",
         sceneLabel: "A wall of blocks where an aircraft stands out in orange",
     },
-    {
-        organization: "Infosys Springboard",
-        role: "LLM applications and automation",
-        period: "Nov 2024 – Jan 2025",
-        scene: "wallBars",
-        sceneLabel: "A wall of blocks where a rising bar chart stands out in blue",
-    },
 ];
 
 const projects: Project[] = [
