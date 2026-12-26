@@ -1,121 +1,46 @@
 # Portfolio Website
 
-A modern, professional portfolio website for an AI/ML engineer and researcher, built with Next.js, TypeScript, and Tailwind CSS.
+Portfolio of Rishi Akkala, AI/ML engineer and researcher. One set of 3D blocks is rebuilt into every scene on the page, from the name at the top to a picture for each project.
 
-## Features
+## Tech stack
 
-- 🎨 **Modern Design**: Clean, minimal design with warm copper accents
-- ♿ **Accessible**: Respects `prefers-reduced-motion`, keyboard navigable, high contrast
-- 📱 **Responsive**: Fully responsive across mobile, tablet, and desktop
-- ⚡ **Performance**: Optimized with 30-45 FPS animation cap, lazy loading, and efficient rendering
-- 🎯 **SEO-Friendly**: Proper meta tags, semantic HTML, and Open Graph support
+- Next.js 15 (App Router), React 19 and TypeScript
+- three.js for the block scenes, loaded after the page is readable
+- Plain CSS in `app/globals.css`
+- Anybody and Hanken Grotesk, through `next/font`
 
-## Tech Stack
+`three` is pinned to `0.147.0`. Later versions change color output, light units and instanced buffer updates, so `lib/blocks.js` needs work before upgrading.
 
-- **Framework**: Next.js 15 with App Router
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animation**: HTML Canvas API
-- **Font**: Inter (Google Fonts)
+## Getting started
 
-## Getting Started
+Requires Node.js 18.18 or later.
 
-### Prerequisites
-
-- Node.js 18+ installed
-- npm or yarn package manager
-
-### Installation
-
-1. Install dependencies:
 ```bash
 npm install
-```
-
-2. Run the development server:
-```bash
 npm run dev
 ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser
+Then open [http://localhost:3000](http://localhost:3000). For production, run `npm run build` and `npm start`.
 
-### Build for Production
-
-```bash
-npm run build
-npm start
-```
-
-## Project Structure
+## Project structure
 
 ```
-portfolio/
-├── app/                    # Next.js app directory
-│   ├── layout.tsx         # Root layout with metadata
-│   ├── page.tsx           # Main page
-│   └── globals.css        # Global styles
-├── components/            # React components
-│   ├── Hero.tsx          # Hero section with animation
-│   ├── About.tsx         # About section
-│   ├── TechSkills.tsx    # Skills section
-│   ├── Education.tsx     # Education timeline
-│   ├── Experience.tsx    # Experience section
-│   ├── Publications.tsx  # Publications list
-│   ├── GetInTouch.tsx    # Contact section
-│   └── CanvasAnimation.tsx # F1 car animation
-├── data/                  # Data files
-│   └── portfolio-data.ts # Centralized content
-├── hooks/                 # Custom React hooks
-│   ├── useReducedMotion.ts
-│   └── useClipboard.ts
-├── utils/                 # Utility functions
-│   └── canvasHelpers.ts  # Canvas animation logic
-└── public/               # Static assets
-    └── avatar.png        # Avatar image
+app/          Layout, page, icon and all styles
+components/   One component per section; Portfolio.tsx holds the page state
+data/         portfolio-data.ts, all of the main content
+lib/          blocks.js (3D engine and scenes) and motion.ts (scroll, pointer, type)
 ```
 
-## Customization
+## Changing content
 
-### Update Content
-
-Edit `data/portfolio-data.ts` to update:
-- Personal information
-- Skills and categories
-- Education history
-- Work experience
-- Publications
-- Contact information
-
-### Update Colors
-
-Edit `tailwind.config.ts` to customize the color palette.
-
-### Update Avatar
-
-Replace `public/avatar.png` with your own avatar image.
-
-## Performance Features
-
-- **FPS Capping**: Animation runs at 30-45 FPS for optimal performance
-- **Tab Visibility**: Animation pauses when tab is inactive
-- **Reduced Motion**: Respects user's motion preferences
-- **Image Optimization**: Next.js automatic image optimization
-- **Code Splitting**: Automatic code splitting for faster loads
+Edit `data/portfolio-data.ts`. Each principle, role and project names a `scene`, which must be one of the scenes defined in `lib/blocks.js`. Section headings and short intro lines are in the section's component. Colors are variables at the top of `app/globals.css`; block colors are in `lib/blocks.js`.
 
 ## Accessibility
 
-- Semantic HTML structure
-- Keyboard navigation support
-- High contrast text (WCAG AA compliant)
-- Screen reader friendly
-- `prefers-reduced-motion` support
+- Follows `prefers-reduced-motion`
+- All text and links work without WebGL
+- Semantic sections, visible keyboard focus and labels for every scene
 
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Author
+## Author
 
 **Built by [rishiakkala](https://portfolio1-phi-smoky.vercel.app/)**
-
----
